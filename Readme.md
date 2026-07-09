@@ -44,4 +44,4 @@ This project focuses on deploying a static website on AWS Ec2 using Amazon Linux
 - Add user login and registration 
 - Make the website fully responsive
 ### Summary
-This project demonstrates the deployment of the **Vedika Makeover** website on AWS Ec2 using Amazon Linux and Apache HTTP server. The website was built with HTML and CSS and successfully hosted on an Ec2 instance During this project,I gained hand-on experience with launching an Ec2 instance, connecting through SSH, configuring the Apache web server,deploying website files,and making the website accessible using the Ec2 public IP address. This project strengthened my understanding of cloud hosting, linux server management and web deployment.
+This project demonstrates the deployment of the **Vedika Makeover** website on AWS Ec2 using Amazon Linux and Apache HTTP server. The website was built with HTML and CSS and successfully hosted on an Ec2 instance During this project,I gained hand-on experience with launching an Ec2 
